@@ -830,7 +830,7 @@ def models_status(_: dict[str, str] = Depends(get_current_user)) -> dict[str, An
 
 def _replay_worker(csv_path: str, rows_per_batch: int, interval: float, mode: str) -> None:
     """Stream rows from csv_path in a loop until _replay_stop_event is set."""
-    api_url = "http://127.0.0.1:8000"
+    api_url = os.environ.get("INTERNAL_API_URL") or f"http://127.0.0.1:{os.environ.get('PORT', '8000')}"
     token   = INGEST_TOKEN
     batch   = 0
 
