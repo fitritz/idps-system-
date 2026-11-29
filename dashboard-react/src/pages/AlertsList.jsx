@@ -81,6 +81,14 @@ function AlertsList() {
     loadAlerts();
   }, [page, pageSize, filters]);
 
+  // Auto-poll every 5 seconds so new rows appear without manual refresh
+  useEffect(() => {
+    const interval = setInterval(() => {
+      loadAlerts();
+    }, 5000);
+    return () => clearInterval(interval);
+  }, [page, pageSize, filters]);
+
   useEffect(() => {
     websocket.connect();
     
