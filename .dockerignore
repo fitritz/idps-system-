@@ -1,0 +1,13 @@
+.git
+.env
+.pytest_cache
+__pycache__
+**/__pycache__
+**/node_modules
+**/.pytest_cache
+data/raw
+data/reports
+literature
+**/*.pdf
+**/*.pkl
+**/*.png

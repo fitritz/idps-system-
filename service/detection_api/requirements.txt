@@ -1,0 +1,11 @@
+fastapi==0.135.1
+uvicorn[standard]==0.41.0
+numpy==2.2.6
+pandas==2.3.2
+scikit-learn==1.7.2
+# CPU-only variant keeps the local evaluation image free of GPU/NCCL payloads.
+xgboost-cpu==3.2.0
+lightgbm==4.6.0
+joblib==1.5.2
+bcrypt==4.2.1
+python-multipart==0.0.20

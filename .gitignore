@@ -1,0 +1,96 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+
+# Build artifacts
+dashboard-react/build/
+
+# Large files
+*.tar.gz
+*.deb
+*.zip
+
+# Zeek
+zeek-*/
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Project specific
+report/
+results_official_holdout.txt
+packet_filter.log
+conn.log
+dns.log
+google-chrome-stable_current_amd64.deb
+
+# Dev tooling / local only
+.venv/
+.gemini/
+.vscode/
+.idea/
+scratch_*.py
+globalPrompt.txt
+assignWorkPrompt.txt
+skill-library/
+
+# Private planning docs (not for repo)
+dev_assignment_plan.md
+DEV1_PROGRESS.md
+
+# ML model artifacts (tracked separately / too large for git)
+service/models/artifacts/
+*.pkl
+*.h5
+
+# Documentation media
+documentation/ml_engine_test.mp4
+
+# Backup files created by editors
+*.backup
+
+# Large ML datasets (untracked)
+data/
+
+# PyTorch Lightning training logs
+service/models/src/lightning_logs/
+
