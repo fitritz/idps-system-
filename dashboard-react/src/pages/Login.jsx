@@ -142,7 +142,13 @@ function Login() {
                 sx={{
                   '& .MuiOutlinedInput-root': {
                     borderRadius: 2,
-                  }
+                  },
+                  '& .MuiInputBase-input': {
+                    color: '#111827',
+                  },
+                  '& .MuiInputLabel-root': {
+                    color: '#6b7280',
+                  },
                 }}
               />
               
@@ -176,7 +182,13 @@ function Login() {
                 sx={{
                   '& .MuiOutlinedInput-root': {
                     borderRadius: 2,
-                  }
+                  },
+                  '& .MuiInputBase-input': {
+                    color: '#111827',
+                  },
+                  '& .MuiInputLabel-root': {
+                    color: '#6b7280',
+                  },
                 }}
               />
               
